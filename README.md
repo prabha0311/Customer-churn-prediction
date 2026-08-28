@@ -19,7 +19,8 @@ This project aims to identify key drivers of customer churn and build a predicti
 - **Size:** 11,260 customer records
 - **Features:** Customer demographics, account information, service usage patterns
 - **Target Variable:** Churn (binary: churned or retained)
-- **Data Source:** [Add your data source/link here]
+- **Data Source:** [Customer Churn Data.xlsx](https://github.com/user-attachments/files/31556279/Customer.Churn.Data.xlsx)
+
 - **Train-Test Split:** [Add your split ratio, e.g., 80-20]
 
 ---
